@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../fieldbook-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "3743c64",
+  "objective": "Close the fleet-standards gaps: add the root CONTEXT.md with the product class declaration, backfill the two empty 2026-11-23 handoffs from git, remove the banned glyph from the README",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md",
+    ".agents/handoffs"
+  ],
+  "started": "2026-12-16T12:27:47-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:30:45-05:00"
+}
